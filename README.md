@@ -19,8 +19,5 @@ FacilityCare is a proposed application designed to help organize and monitor sch
 - Garcia, Iyar Rhien C.
 - Usman, Aliyyah Fatima A.
 
-## Technologies
-To be finalized by the group.
-
 ## Project Status
 Project Proposal and Initial Development
