@@ -1,7 +1,7 @@
 # FacilityCare
 ### School Facility Maintenance and Reporting System
 
-**CS2 Group Project — 8-Mahogany, eGroup 2**
+**CS2 Group Project — 8-Mahogany, Group 2**
 
 ## About the Project
 FacilityCare is a proposed application designed to help organize and monitor school facility maintenance concerns at PSHS-SRC. It aims to provide a way for users to submit maintenance reports, track their status, and view summaries of reported concerns.
